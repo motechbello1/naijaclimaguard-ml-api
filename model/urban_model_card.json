@@ -1,13 +1,13 @@
 {
   "name": "NaijaClimaGuard Urban Flood Model Candidate",
   "status": "shadow_candidate_not_production",
-  "trained_at": "2026-11-30T11:57:28.060326+00:00",
+  "trained_at": "2026-12-01T19:33:23.554688+00:00",
   "raw_positive_news_articles": 234,
   "independent_incident_days": 120,
-  "archive_complete_positive_rows": 111,
-  "states_represented": 26,
-  "training_rows": 417,
-  "test_rows": 105,
+  "archive_complete_positive_rows": 119,
+  "states_represented": 28,
+  "training_rows": 445,
+  "test_rows": 112,
   "features": [
     "rain_1h_mm",
     "rain_3h_mm",
@@ -21,9 +21,9 @@
     "month"
   ],
   "metrics": {
-    "roc_auc": 0.553370786516854,
-    "pr_auc": 0.2192154687660241,
-    "brier": 0.23019218325630103
+    "roc_auc": 0.5427277872099604,
+    "pr_auc": 0.1920580630873517,
+    "brier": 0.21381748626558617
   },
   "label_note": "Positive labels are state/location incident-days clustered from news reports describing observed flooding. Multiple articles about the same event count once. Recent incidents remain evidence-only until event-hour archive rainfall is available. Negative labels are noisy nearby dates with no known flood report and are excluded near known incident days.",
   "known_limitations": [
